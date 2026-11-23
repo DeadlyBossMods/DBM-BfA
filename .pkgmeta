@@ -1,5 +1,8 @@
 package-as: DBM-Raids-BfA
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
   DBM-Raids-BfA/DBM-BfA: DBM-BfA
   DBM-Raids-BfA/DBM-Raids-BfA: DBM-Raids-BfA
