@@ -25,7 +25,7 @@ L:SetWarningLocalization({
 })
 
 L:SetTimerLocalization({
-	chuteTimer		= "След. Желоб (%s)"
+	chuteTimer		= "След. желоб (%s)"
 })
 
 L:SetOptionLocalization({
@@ -79,9 +79,9 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2195)
 
 L:SetTimerLocalization({
-	timerCallofCrawgCD		= "След. Кроги (%s)",
-	timerCallofHexerCD 		= "След. Ведьмаки (%s)",
-	timerCallofCrusherCD	= "След. Крошители (%s)",
+	timerCallofCrawgCD		= "След. кроги (%s)",
+	timerCallofHexerCD 		= "След. ведьмаки (%s)",
+	timerCallofCrusherCD	= "След. крошители (%s)",
 	timerAddIncoming		= DBM_COMMON_L.INCOMING
 })
 
