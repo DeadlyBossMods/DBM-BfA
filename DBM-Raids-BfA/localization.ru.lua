@@ -7,7 +7,7 @@ local L
 L= DBM:GetModLocalization(2168)
 
 L:SetMiscLocalization({
-	Aggro	 =	"Имеет Аггро"
+	Aggro	 =	"Аггро"
 })
 
 ---------------------------
@@ -21,16 +21,16 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2146)
 
 L:SetWarningLocalization({
-	addsSoon		= "Желоб открылся - cкоро адды"
+	addsSoon		= "Желоб открыт — скоро адды"
 })
 
 L:SetTimerLocalization({
-	chuteTimer		= "Следующий желоб (%s)"
+	chuteTimer		= "След. желоб (%s)"
 })
 
 L:SetOptionLocalization({
-	addsSoon		= "Заранее предупреждать о том, когда желоба открываются и начинают появляться адды",
-	chuteTimer		= "Отсчет времени до открытия желобов"
+	addsSoon		= "Предупреждать заранее об открытии желобов и появлении аддов",
+	chuteTimer		= "Таймер открытия желобов"
 })
 
 ---------------------------
@@ -39,12 +39,12 @@ L:SetOptionLocalization({
 L= DBM:GetModLocalization(2169)
 
 L:SetTimerLocalization({
-	timerOrbLands	= "Сфера (%s) Земли"
+	timerOrbLands	= "Падение сферы (%s)"
 })
 
 L:SetOptionLocalization({
-	timerOrbLands	 =	"Отсчет времени до приземления $spell:267334",
-	EarlyTankSwap	 =	"Показывать предупреждение о замене танка сразу после $spell:265248, вместо ожидания 2-го $spell:265264"
+	timerOrbLands	 =	"Таймер падения $spell:267334",
+	EarlyTankSwap	 =	"Предупреждение о смене танка сразу после $spell:265248, не дожидаясь 2-го $spell:265264"
 })
 
 L:SetMiscLocalization({
@@ -59,13 +59,13 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2166)
 
 L:SetOptionLocalization({
-	ShowHighestFirst3	 =	"Сортировать инфофрейм $spell:265127 по самому высокому стаку дебаффов (вместо самого низкого)<br/>Применяется только в том случае, если не установлено значение 'Только для группы'",
-	ShowOnlyParty		 =	"Показывать $spell:265127 только для Вашей группы. Эта опция всегда сортирует фрейм по порядку группы",
-	SetIconsRegardless	 =	"Устанавливать метки независимо от того, есть ли у пользователя BW помощник (улучшенный)"
+	ShowHighestFirst3	 =	"Сортировать $spell:265127 на инфофрейме: сначала наибольшие стаки. Не действует при включённом «Только для группы»",
+	ShowOnlyParty		 =	"Показывать $spell:265127 только для Вашей группы (сортировка по порядку группы)",
+	SetIconsRegardless	 =	"Ставить метки, даже если помощник рейда использует BigWigs"
 })
 
 L:SetMiscLocalization({
-	BWIconMsg			 =	"DBM передал маркировку иконок в рейде игроку-помощнику BigWigs, чтобы избежать конфликтов с иконками. Убедитесь, что у него включена маркировка, или разжалуйте его, чтобы включить маркировку DBM, или включите опцию переопределения в параметрах Вектиса."
+	BWIconMsg			 =	"DBM передал установку меток помощнику с BigWigs, чтобы избежать конфликтов. Проверьте, что у него включены метки, либо снимите помощника, либо включите опцию переопределения в настройках Вектиса."
 })
 
 ---------------
@@ -79,21 +79,21 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2195)
 
 L:SetTimerLocalization({
-	timerCallofCrawgCD		= "След. Кроги (%s)",
-	timerCallofHexerCD 		= "След. Ведьмаки (%s)",
-	timerCallofCrusherCD	= "След. Крошители (%s)",
+	timerCallofCrawgCD		= "След. кроги (%s)",
+	timerCallofHexerCD 		= "След. ведьмаки (%s)",
+	timerCallofCrusherCD	= "След. крошители (%s)",
 	timerAddIncoming		= DBM_COMMON_L.INCOMING
 })
 
 L:SetOptionLocalization({
-	timerCallofCrawgCD		= "Отсчет времени до начала формирования Крогов",
-	timerCallofHexerCD 		= "Отсчет времени до начала формирования Ведьмаков",
-	timerCallofCrusherCD	= "Отсчет времени до начала формирования Крошителей",
-	timerAddIncoming		= "Отсчет времени до того момента, когда прибывающий адд может быть атакован",
-	TauntBehavior			= "Установить режим таунта для смены танков",
-	TwoHardThreeEasy		= "Меняться местами по 2 стака в героическом/эпохальном режимах, по 3 стака - на других сложностях",--По умолчанию
-	TwoAlways				= "Всегда меняться на 2-х стаках независимо от сложности",
-	ThreeAlways				= "Всегда меняться на 3-х стаках независимо от сложности"
+	timerCallofCrawgCD		= "Таймер появления Крогов",
+	timerCallofHexerCD 		= "Таймер появления Ведьмаков",
+	timerCallofCrusherCD	= "Таймер появления Крошителей",
+	timerAddIncoming		= "Таймер до момента, когда аддов можно атаковать",
+	TauntBehavior			= "Режим таунта при смене танков",
+	TwoHardThreeEasy		= "Смена на 2-х стаках в героич./эпох. режимах, на 3-х — на остальных сложностях",--По умолчанию
+	TwoAlways				= "Всегда меняться на 2-х стаках (любая сложность)",
+	ThreeAlways				= "Всегда меняться на 3-х стаках (любая сложность)"
 })
 
 L:SetMiscLocalization({
@@ -112,7 +112,7 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	warnMatrixFail		= "Показывать предупреждение при падении $spell:263372"
+	warnMatrixFail		= "Предупреждение при падении $spell:263372"
 })
 
 L:SetMiscLocalization({
@@ -181,7 +181,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2335)
 
 L:SetOptionLocalization({
-	AnnounceAlternatePhase	= "Показывать общие предупреждения для фазы, в которой Вы не находитесь<br/>(таймеры всегда будут отображаться независимо от этой опции)"
+	AnnounceAlternatePhase	= "Общие предупреждения для фазы, в которой Вы не находитесь (таймеры показываются всегда)"
 })
 
 ---------------------------
@@ -204,12 +204,12 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2343)
 
 L:SetOptionLocalization({
-	ShowOnlySummary2	= "Скрывать имена игроков при проверке дистанции и показывать только сводную информацию (количество игроков, находящихся рядом)",
-	InterruptBehavior	= "Настройка ротации сбития каста элементалю (перезапишет настройки у всех, если Вы лидер рейда)",
+	ShowOnlySummary2	= "Проверка дистанции: без имён, только сводка (сколько игроков рядом)",
+	InterruptBehavior	= "Ротация прерываний для элементаля (перезапишет настройки остальных, если Вы лидер рейда)",
 	Three				= "Ротация из 3 человек ",--По умолчанию
 	Four				= "Ротация из 4 человек ",
 	Five				= "Ротация из 5 человек ",
-	SetWeather			= "Автоматически снижать настройку плотности погоды на минимум в начале боя и восстанавливать после боя",
+	SetWeather			= "Снижать плотность погоды до минимума на время боя и восстанавливать после",
 })
 
 L:SetMiscLocalization({
@@ -244,7 +244,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2332)
 
 L:SetOptionLocalization({
-	UnstableBehavior2	= "Установить режим крика $spell:293653 для рейда (перезапишет настройки у всех, если Вы лидер рейда)",
+	UnstableBehavior2	= "Режим крика для $spell:293653 (перезапишет настройки остальных, если Вы лидер рейда)",
 	SetOne				= "Камень Бездны (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t), Трезубец/Океан (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:16:32|t), Буря/Гроза (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:16:32|t)",--Default
 	SetTwo				= "Камень Бездны (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t), Трезубец/Океан (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:16:32|t), Буря/Гроза (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:16:32|t)",
 	SetThree			= "Камень Бездны (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t), Трезубец/Океан (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:16:32|t), Буря/Гроза (|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:0:16|t)",
@@ -258,7 +258,7 @@ L:SetMiscLocalization({
 	Storm = "Буря/Гроза",
 	Void = "Камень Бездны",
 	Lunacy = "Безумие",
-	DBMConfigMsg	= "Конфигурация Нестабильного резонанса установлена в %s, чтобы соответствовать конфигурации рейд лидера."
+	DBMConfigMsg	= "Режим «Нестабильного резонанса» изменён на %s — по настройке лидера рейда."
 })
 
 -------------
@@ -324,29 +324,29 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization({
-	SortDesc 				= "Сортировать $spell:298569 на инфофрейме по наибольшему стаку дебаффов (вместо наименьшего)",
-	ShowTimeNotStacks		= "Показывать оставшееся время $spell:298569 на инфофрейме вместо количества стаков",
-	timerStageThreeBerserk	= "Отсчет времени до того момента, когда адды на 3-й фазе впадут в ярость"
+	SortDesc 				= "Сортировать $spell:298569 на инфофрейме: сначала наибольшие стаки",
+	ShowTimeNotStacks		= "Показывать на инфофрейме оставшееся время $spell:298569 вместо стаков",
+	timerStageThreeBerserk	= "Таймер ярости аддов на 3-й фазе"
 })
 
 L:SetMiscLocalization({
-	SoakOrb 			= "Поглощать сферу",
-	AvoidOrb 			= "Избегать сферу",
-	GroupUp 			= "Сгруппироваться",
+	SoakOrb 			= "Поглотить сферу",
+	AvoidOrb 			= "Избегать сферы",
+	GroupUp 			= "Собраться вместе",
 	Spread 				= "Разойтись",
-	Move				= "Продолжить двигаться",
-	DontMove 			= "Перестать двигаться",
+	Move				= "Продолжать движение",
+	DontMove 			= "Стоять на месте",
 	--For Yells
 	HelpSoakMove		= "{rt3}HELP SOAK MOVE{rt3}",--Purple Diamond
 	HelpSoakStay		= "{rt6}HELP SOAK STAY{rt6}",--Blue Square
-	HelpSoak			  = "{rt3}HELP SOAK{rt3}",--Purple Diamond
-	HelpMove			  = "{rt4}HELP MOVE{rt4}",--Green Triangle
-	HelpStay			  = "{rt7}HELP STAY{rt7}",--Red X
-	SoloSoak 			  = "SOLO SOAK",
-	Solo 				    = "SOLO",
+	HelpSoak			= "{rt3}HELP SOAK{rt3}",--Purple Diamond
+	HelpMove			= "{rt4}HELP MOVE{rt4}",--Green Triangle
+	HelpStay			= "{rt7}HELP STAY{rt7}",--Red X
+	SoloSoak 			= "SOLO SOAK",
+	Solo 				= "SOLO",
 	--Not currently used Yells
 	SoloMoving			= "SOLO MOVE",
-	SoloStay			  = "SOLO STAY",
+	SoloStay			= "SOLO STAY",
 	SoloSoakMove		= "SOLO SOAK MOVE",
 	SoloSoakStay		= "SOLO SOAK STAY"
 })
@@ -381,7 +381,7 @@ L:SetGeneralLocalization({
 L= DBM:GetModLocalization(2377)
 
 L:SetOptionLocalization({
-	InterruptBehavior	= "Установить режим прерывания для $spell:316211 (перезапишет все остальные настройки, если Вы лидер рейда)",
+	InterruptBehavior	= "Режим прерываний для $spell:316211 (перезапишет настройки остальных, если Вы лидер рейда)",
 	Four				= "Ротация из 4 человек ",--По умолчанию
 	Five				= "Ротация из 5 человек ",
 	Six					= "Ротация из 6 человек ",
@@ -418,7 +418,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2364)
 
 L:SetOptionLocalization({
-	OnlyParentBondMoves		= "Показывать спецпредупреждение для $spell:310019 только в том случае, если Вы являетесь исходной точкой"
+	OnlyParentBondMoves		= "Спецпредупреждение для $spell:310019, только если Вы являетесь исходной точкой"
 })
 
 L:SetMiscLocalization({
@@ -432,8 +432,8 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2374)
 
 L:SetOptionLocalization({
-	SetIconOnlyOnce		= "Установить метку только один раз при сканировании слизи с самым низким уровнем здоровья, затем отключить, пока хотя бы одна не умрет",
-	InterruptBehavior	= "Установить режим прерываний для $spell:310788 (перезапишет все остальные настройки, если Вы лидер рейда)",
+	SetIconOnlyOnce		= "Ставить метку один раз на слизь с наименьшим здоровьем, затем не обновлять, пока одна не умрёт",
+	InterruptBehavior	= "Режим прерываний для $spell:310788 (перезапишет настройки остальных, если Вы лидер рейда)",
 	Two					= "Ротация из 2 человек ",--По умолчанию
 	Three				= "Ротация из 3 человек ",
 	Four				= "Ротация из 4 человек ",
@@ -451,18 +451,18 @@ L:SetOptionLocalization({
 L= DBM:GetModLocalization(2375)
 
 L:SetOptionLocalization({
-	InterruptBehavior	= "Установить режим прерываний для $spell:224088 (перезапишет все остальные настройки, если Вы лидер рейда)",
+	InterruptBehavior	= "Режим прерываний для $spell:224088 (перезапишет настройки остальных, если Вы лидер рейда)",
 	Four				= "Ротация из 4 человек ",
 	Five				= "Ротация из 5 человек ",--По умолчанию
 	Six					= "Ротация из 6 человек ",
 	NoReset				= "бесконечное увеличение ",
-	ArrowOnGlare		= "Показывать стрелку влево/вправо для направления $spell:317874",
-	HideDead			= "Скрывать мертвых игроков из инфофрейма на НЕэпохальной сложности"
+	ArrowOnGlare		= "Стрелка влево/вправо для направления $spell:317874",
+	HideDead			= "Скрывать мёртвых игроков на инфофрейме (не эпохальный режим)"
 })
 
 L:SetMiscLocalization({
 	ExitMind		= "Выход из разума",
-	Gate			  = "Ворота"
+	Gate			= "Ворота"
 })
 
 -------------
